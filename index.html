@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KM Reforço & Apoio - Aulas de Reforço Escolar em Manaus</title>
+    <meta name="description" content="Aulas de reforço escolar personalizadas em Educandos, Manaus. Professor experiente. Terça a Sexta, 15h às 18h. Agende sua aula!">
+    <meta name="keywords" content="reforço escolar manaus, aulas particulares educandos, apoio escolar AM">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Tela de Carregamento -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="logo-loader">KM</div>
+            <div class="loader-spinner">
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+            </div>
+            <p class="loader-text">Carregando...</p>
+        </div>
+    </div>
+
+    <!-- Header Fixo -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">KM Reforço & Apoio</div>
+            <nav class="nav">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#horarios">Horários</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <div class="header-right">
+                <div id="status" class="status"></div>
+                <a href="#" class="btn-whatsapp-header" onclick="abrirWhatsApp()">WhatsApp</a>
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        </div>
+    </header>
+
+    <!-- Seção Hero -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Reforço Escolar de Qualidade em Manaus</h1>
+                <p class="hero-subtitle">Aulas personalizadas com professor experiente</p>
+                <button class="btn-primary" onclick="abrirModalAgendamento()">Agendar Aula Experimental</button>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800&q=80" alt="Professor em sala de aula moderna">
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Diferenciais -->
+    <section class="diferenciais">
+        <div class="container">
+            <h2>Por que escolher o KM Reforço & Apoio?</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">📚</div>
+                    <h3>Aulas Personalizadas</h3>
+                    <p>Metodologia adaptada às necessidades de cada aluno</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">👨‍🏫</div>
+                    <h3>Professor Qualificado</h3>
+                    <p>Experiência comprovada em educação</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🏠</div>
+                    <h3>Ambiente Acolhedor</h3>
+                    <p>Espaço confortável e propício ao aprendizado</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">⭐</div>
+                    <h3>Resultados Comprovados</h3>
+                    <p>Melhoria no desempenho escolar dos alunos</p>
+                </div>
+            </div>
+            <div class="diferenciais-image">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&q=80" alt="Alunos estudando em grupo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <h2>Sobre Nós</h2>
+                <p>No KM Reforço & Apoio, acreditamos que cada aluno tem seu próprio ritmo e estilo de aprendizagem. Nossa metodologia personalizada identifica as dificuldades específicas de cada estudante e desenvolve estratégias eficazes para superá-las.</p>
+                <p>Com anos de experiência em educação, oferecemos um ambiente acolhedor onde o aluno se sente confortável para tirar dúvidas e desenvolver seu potencial máximo.</p>
+                <button class="btn-secondary" onclick="abrirModalAgendamento()">Conheça Nossa Metodologia</button>
+            </div>
+            <div class="sobre-image">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80" alt="Professor em ambiente profissional">
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="depoimentos">
+        <div class="container">
+            <h2>O que dizem sobre nós</h2>
+            <div class="depoimentos-grid">
+                <div class="depoimento">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&q=80" alt="Depoimento">
+                    <p>"Minha filha melhorou muito em matemática. O professor é muito atencioso e paciente!"</p>
+                    <strong>Maria Silva</strong>
+                    <span>Mãe de aluna do 8º ano</span>
+                </div>
+                <div class="depoimento">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80" alt="Depoimento">
+                    <p>"Excelente profissional! Meu filho recuperou as notas e ganhou confiança nos estudos."</p>
+                    <strong>João Santos</strong>
+                    <span>Pai de aluno do 6º ano</span>
+                </div>
+                <div class="depoimento">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&q=80" alt="Depoimento">
+                    <p>"Ambiente acolhedor e metodologia eficaz. Recomendo muito!"</p>
+                    <strong>Ana Costa</strong>
+                    <span>Mãe de aluno do 9º ano</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Serviços -->
+    <section id="servicos" class="servicos">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="servicos-content">
+                <div class="servicos-list">
+                    <h3>Disciplinas Oferecidas</h3>
+                    <ul>
+                        <li>✓ Matemática</li>
+                        <li>✓ Português</li>
+                        <li>✓ Física</li>
+                        <li>✓ Química</li>
+                        <li>✓ Biologia</li>
+                        <li>✓ História</li>
+                        <li>✓ Geografia</li>
+                        <li>✓ Inglês</li>
+                    </ul>
+                    <h3>Níveis de Ensino</h3>
+                    <ul>
+                        <li>✓ Ensino Fundamental II (6º ao 9º ano)</li>
+                        <li>✓ Ensino Médio (1ª à 3ª série)</li>
+                        <li>✓ Preparação para ENEM</li>
+                    </ul>
+                </div>
+                <div class="servicos-image">
+                    <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=600&q=80" alt="Materiais didáticos e livros">
+                </div>
+            </div>
+            <div class="cta-center">
+                <button class="btn-primary" onclick="abrirModalAgendamento()">Agende Sua Aula Experimental</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Horários e Localização -->
+    <section id="horarios" class="horarios">
+        <div class="container">
+            <h2>Horários e Localização</h2>
+            <div class="horarios-content">
+                <div class="horarios-info">
+                    <div class="horario-box">
+                        <h3>⏰ Horário de Funcionamento</h3>
+                        <p class="horario-destaque">Terça a Sexta</p>
+                        <p class="horario-horas">15:00 às 18:00</p>
+                        <div id="status-detalhado" class="status-detalhado"></div>
+                    </div>
+                    <div class="endereco-box">
+                        <h3>📍 Endereço</h3>
+                        <p>R. Inácio Guimarães</p>
+                        <p>Educandos, Manaus - AM</p>
+                        <a href="https://maps.google.com/?q=R.+Inácio+Guimarães+Educandos+Manaus+AM" target="_blank" class="btn-secondary">Ver no Mapa</a>
+                    </div>
+                </div>
+                <div class="mapa">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3984.0876543210!2d-60.0123456!3d-3.1234567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zM8KwMDcnMjQuNCJTIDYwwrAwMCc0NC40Ilc!5e0!3m2!1spt-BR!2sbr!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contato-content">
+                <div class="contato-form">
+                    <form id="formContato" onsubmit="enviarFormulario(event)">
+                        <input type="text" id="nomeContato" placeholder="Seu nome" required>
+                        <input type="email" id="emailContato" placeholder="Seu e-mail" required>
+                        <input type="tel" id="telefoneContato" placeholder="Seu telefone" required>
+                        <textarea id="mensagemContato" placeholder="Sua mensagem" rows="5" required></textarea>
+                        <button type="submit" class="btn-primary">Enviar Mensagem</button>
+                    </form>
+                </div>
+                <div class="contato-info">
+                    <div class="contato-box">
+                        <h3>📱 WhatsApp</h3>
+                        <p>Entre em contato direto pelo WhatsApp</p>
+                        <a href="#" onclick="abrirWhatsApp()" class="btn-whatsapp-large">+55 92 8469-7140</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 KM Reforço & Apoio. Todos os direitos reservados.</p>
+            <p>R. Inácio Guimarães - Educandos, Manaus - AM</p>
+        </div>
+    </footer>
+
+    <!-- Botão WhatsApp Flutuante -->
+    <a href="#" onclick="abrirWhatsApp()" class="whatsapp-float" title="Fale conosco no WhatsApp">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="white">
+            <path d="M20 0C8.954 0 0 8.954 0 20c0 3.531.923 6.846 2.538 9.723L.876 36.8l7.345-1.923A19.868 19.868 0 0020 40c11.046 0 20-8.954 20-20S31.046 0 20 0zm9.385 28.462c-.385.923-2.154 1.692-3.077 1.846-.923.154-1.692.385-5.692-1.231-5.077-2-8.308-7.154-8.538-7.462-.231-.308-1.923-2.538-1.923-4.846s1.231-3.462 1.692-3.923c.462-.462 1-.615 1.385-.615.308 0 .615 0 .846.077.308.077.692-.077 1.077.846.385.923 1.308 3.231 1.462 3.462.154.231.231.538.077.846-.154.308-.231.462-.462.692-.231.231-.462.538-.692.769-.231.231-.462.462-.231.923.231.462 1.077 1.769 2.308 2.846 1.615 1.385 2.923 1.846 3.385 2 .462.154.769.077 1-.231.231-.308 1-1.154 1.308-1.538.308-.385.615-.308 1 .077.385.385 2.462 1.154 2.846 1.385.385.231.615.308.769.462.154.154.154.846-.231 1.769z"/>
+        </svg>
+    </a>
+
+    <!-- Chatbot -->
+    <div id="chatbot" class="chatbot">
+        <div class="chatbot-header">
+            <div class="chatbot-header-info">
+                <div class="chatbot-avatar">KM</div>
+                <div>
+                    <h4>KM Reforço & Apoio</h4>
+                    <span class="chatbot-status" id="chatbotStatus">Online</span>
+                </div>
+            </div>
+            <button class="chatbot-close" onclick="fecharChatbot()">&times;</button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="chatbot-message bot-message">
+                <p>Olá! 👋 Bem-vindo ao KM Reforço & Apoio. Como posso ajudar?</p>
+            </div>
+        </div>
+        <div class="chatbot-quick-replies" id="quickReplies">
+            <button onclick="enviarResposta('Quero agendar uma aula')">📅 Agendar aula</button>
+            <button onclick="enviarResposta('Quais disciplinas vocês oferecem?')">📚 Disciplinas</button>
+            <button onclick="enviarResposta('Qual o valor das aulas?')">💰 Valores</button>
+            <button onclick="enviarResposta('Falar com o professor')">👨‍🏫 Falar com professor</button>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Digite sua mensagem..." onkeypress="handleChatbotEnter(event)">
+            <button onclick="enviarMensagemChatbot()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Botão do Chatbot -->
+    <button class="chatbot-toggle" onclick="toggleChatbot()" id="chatbotToggle">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
+            <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/>
+            <circle cx="12" cy="10" r="1"/>
+            <circle cx="8" cy="10" r="1"/>
+            <circle cx="16" cy="10" r="1"/>
+        </svg>
+        <span class="chatbot-badge">1</span>
+    </button>
+
+    <!-- Modal de Agendamento -->
+    <div id="modalAgendamento" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="fecharModalAgendamento()">&times;</span>
+            <h2>Agende sua Aula Experimental</h2>
+            <p class="modal-subtitle">Preencha os dados abaixo e entraremos em contato via WhatsApp</p>
+            <form id="formAgendamento" onsubmit="enviarAgendamento(event)">
+                <label for="nomeAluno">Nome do Aluno:</label>
+                <input type="text" id="nomeAluno" required>
+                
+                <label for="serieAno">Série/Ano:</label>
+                <select id="serieAno" required>
+                    <option value="">Selecione...</option>
+                    <option value="6º ano">6º ano</option>
+                    <option value="7º ano">7º ano</option>
+                    <option value="8º ano">8º ano</option>
+                    <option value="9º ano">9º ano</option>
+                    <option value="1ª série">1ª série - Ensino Médio</option>
+                    <option value="2ª série">2ª série - Ensino Médio</option>
+                    <option value="3ª série">3ª série - Ensino Médio</option>
+                </select>
+                
+                <label for="diaPreferencia">Dia da Semana de Preferência:</label>
+                <select id="diaPreferencia" required>
+                    <option value="">Selecione...</option>
+                    <option value="Terça-feira">Terça-feira</option>
+                    <option value="Quarta-feira">Quarta-feira</option>
+                    <option value="Quinta-feira">Quinta-feira</option>
+                    <option value="Sexta-feira">Sexta-feira</option>
+                </select>
+                
+                <button type="submit" class="btn-primary">Enviar para WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
